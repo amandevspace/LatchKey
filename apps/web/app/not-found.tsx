@@ -1,0 +1,2 @@
+import { ButtonLink, Container } from "@/components/ui/ui";
+export default function NotFound() { return <Container className="py-24 text-center"><p className="font-mono text-sm text-emerald-300">404</p><h1 className="mt-3 text-3xl font-semibold">Page not found</h1><p className="mt-2 text-zinc-400">The page does not exist or is not available to you.</p><div className="mt-8"><ButtonLink href="/resources">Browse resources</ButtonLink></div></Container>; }

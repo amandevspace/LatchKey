@@ -1,0 +1,21 @@
+{
+  "name": "latchkey",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "e2e"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm test -w apps/api",
+    "build": "npm run build --workspaces --if-present",
+    "migrate": "npm run migrate -w apps/api",
+    "dev:api": "npm run dev -w apps/api",
+    "secret-scan": "node scripts/secret-scan.mjs",
+    "verify": "node scripts/verify.mjs"
+  }
+}
